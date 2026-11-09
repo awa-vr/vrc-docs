@@ -1,5 +1,5 @@
 ---
-title: VPM Tools
+# title: Tools
 ---
 
 <script>
@@ -24,13 +24,29 @@ title: VPM Tools
     }
 </script>
 
-A collection of free and open-source tools made to make editing and making VRChat avatars faster and easier. All tools are licensed under [MIT](https://mit-license.org/) license.
+{{< hextra/hero-badge >}}
+  <div class="hx:w-2 hx:h-2 hx:rounded-full hx:bg-primary-400"></div>
+  <span>Free, open source</span>
+  {{< icon name="arrow-circle-right" attributes="height=14" >}}
+{{< /hextra/hero-badge >}}
+
+<div class="hx:mt-6 hx:mb-6">
+{{< hextra/hero-headline >}}
+  Useful Unity tools&nbsp;<br class="hx:sm:block hx:hidden" />for VRChat avatar creation
+{{< /hextra/hero-headline >}}
+</div>
+
+<div class="hx:mb-12">
+{{< hextra/hero-subtitle >}}
+  A collection of free and open-source tools made to make editing and making VRChat avatars faster and easier. All tools are licensed under [MIT](https://mit-license.org/) license.
+{{< /hextra/hero-subtitle >}}
+</div>
 
 > [!NOTE] Adding to VCC
 > <span>
 >    <code>https://awa-vr.github.io/vrc-tools-vpm/index.json</code>
->    <button class="button-link" type="button" onclick="copyVPMToClipboard(this)">Copy URL</button>
->    <a class="button-link" href="vcc://vpm/addRepo?url=https://awa-vr.github.io/vrc-tools-vpm/index.json">Add to VCC</a>
+>    <button class="not-prose hx:font-medium hx:cursor-pointer hx:px-6 hx:py-3 hx:rounded-full hx:text-center hx:text-white hx:inline-block hx:bg-primary-600 hx:hover:bg-primary-700 hx:hextra-focus-visible hx:dark:bg-primary-600 hx:dark:hover:bg-primary-700 hx:transition-all hx:ease-in hx:duration-200" type="button" onclick="copyVPMToClipboard(this)">Copy URL</button>
+>    <a href="vcc://vpm/addRepo?url=https://awa-vr.github.io/vrc-tools-vpm/index.json" class="not-prose hx:font-medium hx:cursor-pointer hx:px-6 hx:py-3 hx:rounded-full hx:text-center hx:text-white hx:inline-block hx:bg-primary-600 hx:hover:bg-primary-700 hx:hextra-focus-visible hx:dark:bg-primary-600 hx:dark:hover:bg-primary-700 hx:transition-all hx:ease-in hx:duration-200">Add to VCC</a>
 > </span>
 
 {{< cards cols="3" >}}
