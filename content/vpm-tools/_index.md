@@ -50,7 +50,7 @@
 > </span>
 
 {{< cards cols="3" >}}
-{{< card title="Animation Clip Organizer" link="animation-property-finder" image="/images/vpm-tools/animation-clip-organizer/clip-selector.png" subtitle="Adds cleaner UI for selecting animation clips in the Animation Clip Editor window." >}}
+{{< card title="Animation Clip Organizer" link="animation-clip-organizer" image="/images/vpm-tools/animation-clip-organizer/clip-selector.png" subtitle="Adds cleaner UI for selecting animation clips in the Animation Clip Editor window." >}}
 {{< card title="Animation Property Finder" link="animation-property-finder" image="/images/vpm-tools/animation-property-finder/window.png" subtitle="Quickly find what animation clips animate a given property on a GameObject." >}}
 {{< card title="Controller Cleaner" link="controller-cleaner" image="/images/vpm-tools/controller-cleaner/window.png" subtitle="Clean up unneeded subassets from an animator controller." >}}
 {{< card title="HierarchyPlus" link="hierarchyplus" image="/images/vpm-tools/hierarchy-plus/window.png" subtitle="Various tweaks for unity's Hierarchy panel." >}}
